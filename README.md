@@ -86,6 +86,27 @@ I enjoy working with data to discover meaningful patterns, build dashboards, gen
 
 ---
 
+## 💬 Customer Feedback Analyzer
+
+**Objective:** Turn customer reviews into structured sentiment, score, and topic insights using AI.
+
+### What I worked on
+
+* Built a Streamlit dashboard for analyzing multiple reviews
+* Created a FastAPI endpoint to process each review
+* Integrated Google Gemini to classify sentiment and identify a one-word theme
+* Assigned each review a score from 1 to 5
+* Saved successful analyses automatically in a SQLite database
+* Summarized review count, average score, positive share, and common themes
+
+### Skills Used
+
+`Python` `Streamlit` `FastAPI` `Google Gemini API` `SQLite` `Pydantic` `REST APIs` `Sentiment Analysis`
+
+🔗 **Repository:** [Customer Feedback Analyzer](https://github.com/pavanshettyyg-pixel/Customer-Feedback-Analyzer)
+
+---
+
 ## 👥 HR Analytics
 
 **Objective:** Analyze employee data to understand workforce trends and HR performance indicators.
