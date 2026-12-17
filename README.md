@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Pavan Shetty
 
-### 💻 Computer Science Graduate | 📊 Data Analytics | 🔐 Cybersecurity
+### 💻 Computer Science Graduate | 📊 Data Analytics | 🔐 Cybersecurity | AI Engineer
 
 I'm a Computer Science graduate specializing in **Cyber Security**, currently focused on building my career in **Data Analytics and Technology**.
 
